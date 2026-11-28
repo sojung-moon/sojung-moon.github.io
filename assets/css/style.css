@@ -203,10 +203,10 @@ a.dot:hover { background: var(--muted); }
 .year-group h2 small { margin-left: 6px; font-size: 12px; font-weight: 400; color: var(--muted); }
 
 /* ───────── 별점 ───────── */
-.stars { position: relative; display: inline-block; color: var(--line); letter-spacing: 2px; line-height: 1; font-size: 18px; }
+.stars { position: relative; display: inline-block; color: var(--line); letter-spacing: 0; line-height: 1; font-size: 18px; white-space: nowrap; font-family: "Segoe UI Symbol", "Apple Symbols", sans-serif; }
 .stars::before { content: "★★★★★"; }
 .stars i {
-  position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap;
+  letter-spacing: 0; font-style: normal; position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap;
   width: calc(var(--r) / 5 * 100%); color: var(--accent);
 }
 .stars i::before { content: "★★★★★"; }

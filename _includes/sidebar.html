@@ -25,10 +25,15 @@
   <ul>
     <li><a href="{{ '/book/' | relative_url }}"{% if page.url == '/book/' %} class="on"{% endif %}>{% include icon.html name="book" %}<span>Book</span></a></li>
   </ul>
+
+  <div class="nav-line"></div>
+  <ul>
+    <li><a href="https://daepi.so/@soju" target="_blank" rel="noopener">{% include icon-extra.html name="memo" %}<span>Memo</span></a></li>
+  </ul>
 </nav>
 
 <div class="side-links">
   {%- for l in site.links -%}
-  <a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ l.title }}" title="{{ l.title }}">{% include icon.html name=l.icon %}</a>
+  <a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ l.title }}" title="{{ l.title }}">{% if l.icon == 'settings' %}{% include icon-extra.html name="settings" %}{% else %}{% include icon.html name=l.icon %}{% endif %}</a>
   {%- endfor -%}
 </div>
